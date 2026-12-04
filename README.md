@@ -11,7 +11,9 @@ python HeadPoseEstimationV2.py
 
 You can change the visual source to a between video files and webcam by changing which line is commented out at the top of <HeadPoseEstimationV3.py> the video will be recorded and saved. 
 
-An example of a saved video can be found here: <video controls src="videos/demo_output.mp4" title="Head_Pose_Stock_Video"></video>
+An example of a saved demo can be found here:
+
+![Head Pose Demo](videos/demo_output.gif)
 
 1. designing an App
 
